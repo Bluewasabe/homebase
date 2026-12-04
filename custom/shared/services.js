@@ -792,6 +792,19 @@ window.HB_SERVICES = [
   "link": false
  },
  {
+  "name": "c4-world",
+  "label": "C4 World",
+  "host": "hub",
+  "kind": "http",
+  "url": "http://192.168.1.141:3304",
+  "port": 3304,
+  "status": "live",
+  "fn": "infra",
+  "kuma": "http",
+  "link": false,
+  "note": "3D view of the same data as C1 Jarvis"
+ },
+ {
   "name": "github",
   "label": "GitHub",
   "host": "cloud",
