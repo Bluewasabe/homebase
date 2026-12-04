@@ -1,6 +1,12 @@
 # H2 Rack — grouped by function. Uptime Kuma is the headline.
 
 - Status:
+    - Pulse:
+        icon: mdi-heart-pulse
+        href: http://192.168.1.141:3310
+        description: Homelab, Game Servers, Blue-intel, FIBI
+        server: hub
+        container: pulse
     - Uptime Kuma:
         icon: uptime-kuma.png
         href: http://192.168.1.141:3001

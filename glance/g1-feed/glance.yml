@@ -35,6 +35,7 @@ pages:
                   - { title: Nginx Proxy Manager, url: "http://192.168.1.106:40081", icon: di:nginx-proxy-manager }
                   - { title: UniFi, url: "https://192.168.1.1", icon: di:unifi }
                   - { title: Uptime Kuma, url: "http://192.168.1.141:3001", icon: di:uptime-kuma }
+                  - { title: Pulse, url: "http://192.168.1.141:3310", icon: mdi:heart-pulse }
                   - { title: Open WebUI, url: "http://192.168.1.217:3000", icon: di:open-webui }
                   - { title: n8n, url: "http://192.168.1.217:5678", icon: di:n8n }
                   - { title: Vaultwarden, url: "http://192.168.1.217:8222", icon: di:vaultwarden }
@@ -150,6 +151,7 @@ pages:
               - { title: FIBI, url: "https://alwaysbookit.com", check-url: "http://192.168.4.93:5050/", icon: mdi:airplane }
               - { title: Plausible, url: "http://192.168.1.224:8000", icon: di:plausible }
               - { title: Uptime Kuma, url: "http://192.168.1.141:3001", icon: di:uptime-kuma }
+              - { title: Pulse, url: "http://192.168.1.141:3310", icon: mdi:heart-pulse }
 
           - type: docker-containers
             title: Containers on hub

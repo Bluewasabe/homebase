@@ -671,6 +671,19 @@ window.HB_SERVICES = [
   "kuma": "none"
  },
  {
+  "name": "pulse",
+  "label": "Pulse",
+  "host": "hub",
+  "kind": "http",
+  "url": "http://192.168.1.141:3310",
+  "port": 3310,
+  "status": "live",
+  "fn": "infra",
+  "icon": "mdi-heart-pulse",
+  "kuma": "http",
+  "note": "Homelab, Game Servers, Blue-intel and FIBI status pages; data pushed every 3 h by the BlueRig task Pulse collect (pulse repo, local/)"
+ },
+ {
   "name": "feed",
   "label": "healthwatch feed",
   "host": "hub",
