@@ -46,7 +46,8 @@ Plan (phases 0+1): `docs/superpowers/plans/2026-09-15-phase-0-1-bakeoff.md`
 - [x] homelab-map.md container tables regenerated (`ops/map-tables.py`)
 - [x] PR opened — https://github.com/Bluewasabe/homebase/pull/1
 - [x] Three from-scratch variants added on request: C1 JARVIS :3301 (replaced Flight Deck on request), C2 Rack :3302, C3 Transit :3303 (`custom/`, one nginx + mcstatus sidecar, `compose/custom`). Artifact: https://claude.ai/artifact/WHNeZyteFE9ZffZEx5Bh5U
-- [ ] **Chris picks the winner** (nine candidates now)
+- [x] C4 World :3304 added on request (2026-12-04): 3D Three.js view of the C1 Jarvis data, deep links for the Stream Deck (`?select=host:<name>`, `?select=core`). Shares the custom nginx; one more port
+- [ ] **Chris picks the winner** (ten candidates now; C4 is a companion to C1 rather than a rival)
 
 ### On Chris
 - UniFi read-only local user (for a UniFi widget in phase 2)
