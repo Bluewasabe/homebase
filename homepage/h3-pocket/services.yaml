@@ -21,6 +21,10 @@
               label: Sweep
               format: relativeDate
               style: short
+    - Pulse:
+        icon: mdi-heart-pulse
+        href: http://192.168.1.141:3310
+        description: Homelab, Game Servers, Blue-intel, FIBI
     - Uptime Kuma:
         icon: uptime-kuma.png
         href: http://192.168.1.141:3001

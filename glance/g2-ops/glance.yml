@@ -164,6 +164,7 @@ pages:
               - { title: FIBI, url: "https://alwaysbookit.com", check-url: "http://192.168.4.93:5050/", icon: mdi:airplane }
               - { title: Plausible, url: "http://192.168.1.224:8000", icon: di:plausible }
               - { title: Uptime Kuma, url: "http://192.168.1.141:3001", icon: di:uptime-kuma }
+              - { title: Pulse, url: "http://192.168.1.141:3310", icon: mdi:heart-pulse }
 
           - type: monitor
             title: Apps

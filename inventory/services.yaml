@@ -79,6 +79,7 @@
 
 # ---------------------------------------------------------------- hub (this project)
 - {name: uptime-kuma,         label: Uptime Kuma,    host: hub, kind: http, url: "http://192.168.1.141:3001", port: 3001, status: live, fn: infra, icon: uptime-kuma.png, kuma: none}
+- {name: pulse,               label: Pulse,          host: hub, kind: http, url: "http://192.168.1.141:3310", port: 3310, status: live, fn: infra, icon: mdi-heart-pulse, kuma: http, note: "Homelab, Game Servers, Blue-intel and FIBI status pages; data pushed every 3 h by the BlueRig task Pulse collect (pulse repo, local/)"}
 - {name: feed,                label: healthwatch feed, host: hub, kind: http, url: "http://192.168.1.141:3009/latest.json", port: 3009, status: live, fn: infra, icon: mdi-heart-pulse, kuma: http, link: false}
 - {name: h1-console,          label: H1 Console,     host: hub, kind: http, url: "http://192.168.1.141:3101", port: 3101, status: live, fn: infra, kuma: http, link: false}
 - {name: h2-rack,             label: H2 Rack,        host: hub, kind: http, url: "http://192.168.1.141:3102", port: 3102, status: live, fn: infra, kuma: http, link: false}
