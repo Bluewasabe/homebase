@@ -2,7 +2,7 @@
 # proxies the data sources on the same origin, so the pages need no CORS and
 # no secrets: /feed/ /kuma/ /pve/ /plex/ /mc/
 #
-#   3301 c1-jarvis   3302 c2-rack   3303 c3-transit
+#   3301 c1-jarvis   3302 c2-rack   3303 c3-transit   3305 c5-home (Brain over Map, BR-19)
 services:
   custom:
     image: nginx:alpine
@@ -12,6 +12,7 @@ services:
       - "3301:3301"
       - "3302:3302"
       - "3303:3303"
+      - "3305:3305"
     environment:
       HUB_IP: ${HUB_IP}
       PROXMOX_URL: ${PROXMOX_URL}
@@ -19,6 +20,7 @@ services:
       PROXMOX_TOKEN_SECRET: ${PROXMOX_TOKEN_SECRET}
       PLEX_URL: ${PLEX_URL}
       PLEX_TOKEN: ${PLEX_TOKEN}
+      GITHUB_BRAIN_TOKEN: ${GITHUB_BRAIN_TOKEN:-}
     volumes:
       - ../../custom:/usr/share/nginx/html:ro
       - ./nginx:/etc/nginx/templates:ro

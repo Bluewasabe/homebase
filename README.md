@@ -8,6 +8,7 @@ Runs on a small Proxmox LXC (`hub`, 192.168.1.141). LAN only.
 
 | What | Where |
 |---|---|
+| **Home (picked 2026-12-10)** | Brain over Map `:3305` · press `/` to search everything · `?demo` for sample data |
 | Bake-off variants (pick one) | H1 Console `:3101` · H2 Rack `:3102` · H3 Pocket `:3103` · G1 Feed `:3201` · G2 Ops `:3202` · G3 Pages `:3203` |
 | Up/down for every host and service | Uptime Kuma `:3001`, public status page `/status/homelab` |
 | Fleet snapshot (JSON) | `:3009/latest.json`, refreshed every 5 minutes by healthwatch on BlueRig |

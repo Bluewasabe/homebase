@@ -27,6 +27,7 @@ const TARGETS_ALL = [
   { name: 'c1-jarvis', url: `http://${HUB}:3301/` },
   { name: 'c2-rack',    url: `http://${HUB}:3302/` },
   { name: 'c3-transit', url: `http://${HUB}:3303/` },
+  { name: 'c5-home', url: `http://${HUB}:3305/` },
   { name: 'kuma-status', url: `http://${HUB}:3001/status/homelab` },
 ];
 const TARGETS = ONLY.length ? TARGETS_ALL.filter(t => ONLY.includes(t.name)) : TARGETS_ALL;
