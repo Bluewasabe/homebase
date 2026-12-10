@@ -8,3 +8,6 @@ docs/artifact/custom-three.html
 
 # local backups made before edits
 *.bak-*
+
+# generated from the private brain repo; lives on hub only
+state/

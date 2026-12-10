@@ -65,7 +65,21 @@ Plan (phases 0+1): `docs/superpowers/plans/2026-09-15-phase-0-1-bakeoff.md`
 
 ---
 
-## Phase 2 — Promote + retire *(not started)*
+## Phase 2 — Promote + retire *(in progress)*
+
+**Winner picked 2026-12-10 (Chris): "Brain over Map"** (BR-19 in the brain; prototype https://claude.ai/artifact/GiGQG8CQyPTwrWGXAxdn4U, tab 2). Built as `custom/c5-home` on **:3305**, LAN only for step one. It is also the launcher for everything: Spaces (projects with their hosted links, repos and claude.ai artifacts) and a search-everything box (`/` or Ctrl+K).
+
+- [x] `custom/c5-home`: the prototype on live data. Lab state through the existing same-origin proxy (`/shared/data.js`: feed, Kuma, Proxmox, Plex, mcstatus); changes between 30 s polls become events (Kuma up/down, container restarts, host reachability, each healthwatch sweep). Three.js r128 vendored, so it works with no internet.
+- [x] Brain layer v0: the brain repo's commits through nginx `/gh/` (read-only token `GITHUB_BRAIN_TOKEN` in hub `.env`, GET only); each commit beams to its brain section. Switches to brain-hub `/events` when BR-18 phase 1 ships.
+- [x] Launcher: `ops/sync-artifacts.py ../brain --push` builds `launcher.json` from the brain's `tools/homebase/projects.yaml` + `agents/pepper/ARTIFACTS.md` and copies it to hub's feed dir (`/feed/launcher.json`). Never committed here: this repo is public and the artifact links are private. Career and health artifacts are left out by rule.
+- [x] `?demo` runs the page on sample events with no data sources.
+- [ ] On Chris: fine-grained GitHub token, Contents: read on Bluewasabe/brain only → hub `.env` as `GITHUB_BRAIN_TOKEN`
+- [ ] Deploy: `bash ops/deploy.sh custom`, `python ops/sync-artifacts.py ../brain --push`, Kuma sync (new monitor `hub · Homebase`), screenshots of both viewports, look at them
+- [ ] healthwatch: add GPU state to `latest.json` (`hosts[].gpus[{name,status}]`); until then GPU chips show grey
+- [ ] Schedule `sync-artifacts.py --push` (BlueRig task, daily) so new artifacts appear without a hand run
+- [ ] Promote c5-home to :80; screenshot then retire the other eight variants (BR-19 rule: screenshot before retiring)
+- [ ] Then the old list below
+
 - [ ] Winner → `compose/hub` on :80; other five stopped, configs kept
 - [ ] Stop Server-Rig `homepage` + `homarr`; stop pve `homepage-vm` (1005) + delete `homarr-vm` (1004)
 - [ ] Remove `home.bookclub44.com` NPM host + Cloudflare record

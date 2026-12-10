@@ -792,6 +792,19 @@ window.HB_SERVICES = [
   "link": false
  },
  {
+  "name": "c5-home",
+  "label": "Homebase",
+  "host": "hub",
+  "kind": "http",
+  "url": "http://192.168.1.141:3305",
+  "port": 3305,
+  "status": "live",
+  "fn": "infra",
+  "kuma": "http",
+  "link": false,
+  "note": "Brain over Map (BR-19), the chosen front door"
+ },
+ {
   "name": "github",
   "label": "GitHub",
   "host": "cloud",

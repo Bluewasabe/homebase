@@ -89,6 +89,7 @@
 - {name: c1-jarvis,           label: C1 Jarvis,      host: hub, kind: http, url: "http://192.168.1.141:3301", port: 3301, status: live, fn: infra, kuma: http, link: false}
 - {name: c2-rack,             label: C2 Rack,        host: hub, kind: http, url: "http://192.168.1.141:3302", port: 3302, status: live, fn: infra, kuma: http, link: false}
 - {name: c3-transit,          label: C3 Transit,     host: hub, kind: http, url: "http://192.168.1.141:3303", port: 3303, status: live, fn: infra, kuma: http, link: false}
+- {name: c5-home,             label: Homebase,       host: hub, kind: http, url: "http://192.168.1.141:3305", port: 3305, status: live, fn: infra, kuma: http, link: false, note: "Brain over Map (BR-19), the chosen front door"}
 
 # ---------------------------------------------------------------- cloud links (no monitor)
 - {name: github,              label: GitHub,         host: cloud, kind: link, url: "https://github.com/Bluewasabe", status: live, fn: dev, icon: github.png, kuma: none}
