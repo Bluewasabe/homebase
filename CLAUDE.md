@@ -13,6 +13,7 @@ and the dashboard. Phase 1 runs six dashboard variants side by side so Chris can
 phase 2 promotes the winner to port 80.
 
 Spec: `docs/superpowers/specs/2026-09-15-homebase-design.md`. Status: `PLAN.md`.
+**Factory project (BR-19):** build, check, verify and deploy per `FACTORY.md`. Every PR gets an independent `factory-verify` report before Chris merges; the builder never grades its own work.
 
 ## Connect
 
